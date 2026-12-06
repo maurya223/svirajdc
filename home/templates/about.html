@@ -299,7 +299,7 @@
                 {% if doctor.image %}
                     <img src="{{ doctor.image.url }}" alt="{{ doctor.name }}" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #0d6efd;">
                 {% else %}
-                    <img src="{% static 'img/doctor-default.png' %}" alt="Doctor" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #0d6efd;">
+                    <img src="{% static 'img/doctor-default.svg' %}" alt="Doctor" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 4px solid #0d6efd;">
                 {% endif %}
 
                 <h3 style="font-size: 20px; color: #212529;">Dr. {{ doctor.name }}</h3>
